@@ -2,7 +2,7 @@ Welcome to the linux-c-lang wiki!
 
 ## 目录
 
-1. [嵌入式linux c 开发工具]()
+1. [嵌入式linux c 开发工具](./嵌入式linux-c-开发工具)
 2. 数据
 3. 数据的输入输出
 4. 运算符和表达式
